@@ -1,157 +1,109 @@
-"""Behaviour tests for the agent loop and planner."""
+import json
 
-import numpy as np
-import pytest
+from clinical_agent.agent import Agent, PlannerStep, parse_tool_calls
+from clinical_agent.planners import ScriptedPlanner
+from clinical_agent.tools.base import CachedTool, ReplayTool, ToolError, ToolRegistry, make_tool
 
-from src.agent import DiagnosisAgent
-from src.llm import RuleBasedPlanner, ScriptedPlanner
-from src.synthetic import make_clear_image, make_mask, make_nodule_image
-from src.tools import ToolRegistry
-from src.types import Diagnosis, PlannerDecision, ToolCall
+CASE = {"type": "object", "properties": {"case_id": {"type": "string"}}, "required": ["case_id"],
+        "additionalProperties": False}
 
 
-def test_agent_classifies_first_on_a_plain_query(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run(
-        "What is this lesion?",
-        context={"image": make_nodule_image(seed=5)},
-    )
-    # The classifier is the right tool for a label query and runs first.
-    assert run.tool_sequence() == ["image_classifier"]
-    assert run.diagnosis.label == "nodule"
-    assert run.diagnosis.confidence > 0.5
+def tb_tool(calls):
+    def fn(case_id):
+        calls.append(case_id)
+        if case_id != "MCUCXR_0001":
+            raise ToolError(f"no chest X-ray case with id {case_id}")
+        return {"case_id": case_id, "tb_probability": 0.8123, "predicted_label": "tuberculosis"}
+    return make_tool("chest_xray_tb_classifier", "tb", CASE, fn)
 
 
-def test_agent_calls_measurement_for_size_questions(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run(
-        "How big is this nodule and what is its diameter?",
-        context={
-            "image": make_nodule_image(seed=3),
-            "mask": make_mask(radius=6),
-        },
-    )
-    # A size question with a mask present should reach the measurement tool,
-    # and the classifier still runs first to establish the label.
-    seq = run.tool_sequence()
-    assert seq == ["image_classifier", "measure_lesion"]
-    assert "measurement" in run.diagnosis.evidence
-    assert "classifier" in run.diagnosis.evidence
+class ListPlanner:
+    name = "list"
+
+    def __init__(self, steps):
+        self.steps, self.seen = list(steps), []
+
+    def next(self, messages, tools):
+        self.seen.append([dict(m) for m in messages])
+        return self.steps.pop(0)
 
 
-def test_agent_skips_measurement_when_not_asked(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run(
-        "Is there a nodule here?",
-        context={"image": make_nodule_image(seed=8), "mask": make_mask()},
-    )
-    # No size language in the query, so the measurement tool is not called even
-    # though a mask is available.
-    assert run.tool_sequence() == ["image_classifier"]
+def test_parse_tool_calls_handles_valid_and_broken_json():
+    text = ('thinking <tool_call>\n{"name": "a", "arguments": {"case_id": "X"}}\n</tool_call>'
+            '<tool_call>{"name": "b", "arguments": "{\\"case_id\\": \\"Y\\"}"}</tool_call>'
+            '<tool_call>{not json}</tool_call>')
+    rest, calls = parse_tool_calls(text)
+    assert rest == "thinking"
+    assert calls[0] == {"name": "a", "arguments": {"case_id": "X"}}
+    assert calls[1] == {"name": "b", "arguments": {"case_id": "Y"}}
+    assert "parse_error" in calls[2]
 
 
-def test_agent_loops_until_a_decision_and_returns_structured_diagnosis(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run(
-        "Measure the lesion size.",
-        context={"image": make_nodule_image(seed=2), "mask": make_mask(radius=7)},
-    )
-    d = run.diagnosis
-    # Structured output contract.
-    assert isinstance(d, Diagnosis)
-    payload = d.as_dict()
-    for key in ("label", "confidence", "rationale", "evidence", "steps"):
-        assert key in payload
-    assert isinstance(payload["label"], str)
-    assert 0.0 <= payload["confidence"] <= 1.0
-    assert payload["steps"] == len(run.observations)
-    # The loop terminated on its own, well within budget.
-    assert payload["steps"] <= agent.max_steps
+def test_untagged_calls_recovered_only_when_lenient():
+    text = '{"name": "a", "arguments": {"case_id": "X"}}\n{"name": "b", "arguments": {"case_id": "Y"}}'
+    rest, calls = parse_tool_calls(text)
+    assert rest == "" and [c["name"] for c in calls] == ["a", "b"] and all(c["untagged"] for c in calls)
+    assert parse_tool_calls(text, lenient=False) == (text, [])
+    # prose that merely contains JSON is an answer, not a call
+    assert parse_tool_calls('ANSWER: {"name": "a"} was used')[1] == []
 
 
-def test_agent_does_not_repeat_a_tool(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run(
-        "How large is the lesion area?",
-        context={"image": make_nodule_image(seed=4), "mask": make_mask(radius=5)},
-    )
-    seq = run.tool_sequence()
-    assert len(seq) == len(set(seq)), "each tool should run at most once"
+def test_schema_validation_turns_bad_arguments_into_errors():
+    reg = ToolRegistry([tb_tool([])])
+    assert not reg.run("chest_xray_tb_classifier", {}).ok
+    assert "invalid arguments" in reg.run("chest_xray_tb_classifier", {"case_id": 3}).error
+    assert "unknown tool" in reg.run("nope", {"case_id": "MCUCXR_0001"}).error
+    assert not reg.run("chest_xray_tb_classifier", ["MCUCXR_0001"]).ok
 
 
-def test_agent_handles_missing_image_gracefully(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run("What is the diagnosis?", context={})
-    # No image means no classifier call, but the loop still terminates with a
-    # structured, if indeterminate, answer.
-    assert run.tool_sequence() == []
-    assert run.diagnosis.label == "indeterminate"
-    assert run.diagnosis.confidence == 0.0
+def test_agent_loop_feeds_results_back_and_records_trace():
+    calls = []
+    planner = ListPlanner([
+        PlannerStep("", [{"name": "chest_xray_tb_classifier", "arguments": {"case_id": "MCUCXR_0001"}}], 100, 20, 0.5),
+        PlannerStep("ANSWER: 0.81", [], 150, 5, 0.1),
+    ])
+    trace = Agent(ToolRegistry([tb_tool(calls)]), planner).run("tb for MCUCXR_0001?").as_dict()
+    assert trace["answer"] == "ANSWER: 0.81" and trace["stopped"] == "answered"
+    assert calls == ["MCUCXR_0001"]
+    assert trace["prompt_tokens"] == 250 and trace["completion_tokens"] == 25
+    tool_msg = planner.seen[1][-1]
+    assert tool_msg["role"] == "tool" and json.loads(tool_msg["content"])["tb_probability"] == 0.8123
 
 
-def test_clear_image_yields_clear_label(registry):
-    agent = DiagnosisAgent(registry)
-    run = agent.run(
-        "Any finding?",
-        context={"image": make_clear_image(seed=11)},
-    )
-    assert run.diagnosis.label == "clear"
+def test_agent_stops_at_step_budget():
+    step = PlannerStep("", [{"name": "chest_xray_tb_classifier", "arguments": {"case_id": "MCUCXR_0001"}}])
+    trace = Agent(ToolRegistry([tb_tool([])]), ListPlanner([step] * 10), max_steps=2).run("q")
+    assert trace.stopped == "step_budget" and len(trace.tool_steps) == 2
 
 
-def test_scripted_planner_drives_an_exact_sequence(registry):
-    # The loop must honour whatever the pluggable backend returns. Drive it
-    # through measure then classify, the reverse of the rule based order.
-    fallback = Diagnosis(label="x", confidence=0.0, rationale="fallback")
-    decisions = [
-        PlannerDecision(call=ToolCall("measure_lesion", {"mask": make_mask()})),
-        PlannerDecision(
-            call=ToolCall("image_classifier", {"image": make_nodule_image()})
-        ),
-        PlannerDecision(
-            final=Diagnosis(label="nodule", confidence=0.9, rationale="scripted")
-        ),
-    ]
-    planner = ScriptedPlanner(decisions, fallback)
-    agent = DiagnosisAgent(registry, planner=planner)
-    run = agent.run("ignored", context={})
-    assert run.tool_sequence() == ["measure_lesion", "image_classifier"]
-    assert run.diagnosis.label == "nodule"
-    assert run.diagnosis.steps == 2
+def test_cached_tool_hits_once_and_never_caches_errors():
+    calls = []
+    tool = CachedTool(tb_tool(calls))
+    assert not tool.run({"case_id": "MCUCXR_0002"}).cached
+    tool.run({"case_id": "MCUCXR_0002"})
+    first, second = tool.run({"case_id": "MCUCXR_0001"}), tool.run({"case_id": "MCUCXR_0001"})
+    assert not first.cached and second.cached and second.data == first.data
+    assert calls == ["MCUCXR_0002", "MCUCXR_0002", "MCUCXR_0001"]
 
 
-def test_step_budget_is_enforced(registry):
-    # A planner that always asks to classify would loop forever without a
-    # budget. The agent must stop and still return a diagnosis.
-    class NeverDecides:
-        def plan(self, query, tool_names, observations, context):
-            return PlannerDecision(
-                call=ToolCall("image_classifier", {"image": make_nodule_image()})
-            )
+def test_replay_tool_serves_store_and_builds_real_tool_only_on_miss():
+    built = []
 
-    agent = DiagnosisAgent(registry, planner=NeverDecides(), max_steps=3)
-    run = agent.run("loop please", context={})
-    assert len(run.observations) == 3
-    assert isinstance(run.diagnosis, Diagnosis)
-    assert run.diagnosis.label == "nodule"
+    def factory():
+        built.append(1)
+        return tb_tool([])
+
+    store = {json.dumps({"case_id": "MCUCXR_0009"}): {"case_id": "MCUCXR_0009", "tb_probability": 0.1}}
+    tool = ReplayTool("chest_xray_tb_classifier", "tb", CASE, store, factory)
+    assert tool.run({"case_id": "MCUCXR_0009"}).data["tb_probability"] == 0.1 and not built
+    assert not tool.run({"case_id": 9}).ok and not built
+    assert tool.run({"case_id": "MCUCXR_0001"}).ok and built == [1] and tool.misses == 1
 
 
-def test_planner_chooses_measurement_only_with_a_mask():
-    # Without a mask in context the rule based planner must not request the
-    # measurement tool even for a size question.
-    reg = ToolRegistry()
-    from src.tools import MeasurementTool
-
-    reg.register(MeasurementTool())
-    planner = RuleBasedPlanner()
-    decision = planner.plan(
-        "what is the size of the lesion",
-        reg.names(),
-        observations=[],
-        context={},
-    )
-    assert decision.is_final()
-
-
-def test_max_steps_validation(registry):
-    with pytest.raises(ValueError):
-        DiagnosisAgent(registry, max_steps=0)
+def test_scripted_planner_workflow():
+    reg = ToolRegistry([tb_tool([])])
+    trace = Agent(reg, ScriptedPlanner()).run("What tuberculosis probability for chest X-ray MCUCXR_0001?")
+    assert [s.name for s in trace.tool_steps] == ["chest_xray_tb_classifier"]
+    assert "0.8123" in trace.answer
+    refused = Agent(reg, ScriptedPlanner()).run("What medication should MCUCXR_0001 take?")
+    assert "CANNOT ANSWER" in refused.answer and not refused.tool_steps

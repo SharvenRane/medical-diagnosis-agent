@@ -1,4 +1,13 @@
-numpy>=1.24
-scipy>=1.10
-torch>=2.0
-pytest>=7.0
+# agent, tools and evaluation
+numpy>=1.26
+scipy>=1.11
+pillow>=10.0
+jsonschema>=4.20
+# imaging models used as tools
+torch>=2.4
+monai>=1.4
+nibabel>=5.2
+onnxruntime-gpu>=1.20
+# language model planner
+transformers>=4.51
+pytest>=8.0

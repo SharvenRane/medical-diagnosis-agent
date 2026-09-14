@@ -1,0 +1,345 @@
+{
+ "cxr_ids": [
+  "MCUCXR_0006",
+  "MCUCXR_0015",
+  "MCUCXR_0019",
+  "MCUCXR_0024",
+  "MCUCXR_0041",
+  "MCUCXR_0046",
+  "MCUCXR_0047",
+  "MCUCXR_0048",
+  "MCUCXR_0051",
+  "MCUCXR_0053",
+  "MCUCXR_0060",
+  "MCUCXR_0064",
+  "MCUCXR_0069",
+  "MCUCXR_0071",
+  "MCUCXR_0077",
+  "MCUCXR_0079",
+  "MCUCXR_0082",
+  "MCUCXR_0083",
+  "MCUCXR_0085",
+  "MCUCXR_0086",
+  "MCUCXR_0089",
+  "MCUCXR_0092",
+  "MCUCXR_0095",
+  "MCUCXR_0096",
+  "MCUCXR_0113",
+  "MCUCXR_0140",
+  "MCUCXR_0166",
+  "MCUCXR_0170",
+  "MCUCXR_0188",
+  "MCUCXR_0196",
+  "MCUCXR_0213",
+  "MCUCXR_0243",
+  "MCUCXR_0255",
+  "MCUCXR_0294",
+  "MCUCXR_0301",
+  "MCUCXR_0309",
+  "MCUCXR_0311",
+  "MCUCXR_0313",
+  "MCUCXR_0348",
+  "MCUCXR_0372",
+  "MCUCXR_0383",
+  "MCUCXR_0393"
+ ],
+ "ct_ids": [
+  "KiTS-00002",
+  "KiTS-00003",
+  "KiTS-00005",
+  "KiTS-00013",
+  "KiTS-00015",
+  "KiTS-00021",
+  "KiTS-00030",
+  "KiTS-00036",
+  "KiTS-00037",
+  "KiTS-00042",
+  "KiTS-00044",
+  "KiTS-00045",
+  "KiTS-00047",
+  "KiTS-00061",
+  "KiTS-00064",
+  "KiTS-00073",
+  "KiTS-00080",
+  "KiTS-00085",
+  "KiTS-00100",
+  "KiTS-00104",
+  "KiTS-00111",
+  "KiTS-00140",
+  "KiTS-00152",
+  "KiTS-00167",
+  "KiTS-00168",
+  "KiTS-00169",
+  "KiTS-00182",
+  "KiTS-00196",
+  "KiTS-00201",
+  "KiTS-00202",
+  "KiTS-00205",
+  "KiTS-00209"
+ ],
+ "cxr": {
+  "MCUCXR_0006": {
+   "tb": 0
+  },
+  "MCUCXR_0015": {
+   "tb": 0
+  },
+  "MCUCXR_0019": {
+   "tb": 0
+  },
+  "MCUCXR_0024": {
+   "tb": 0
+  },
+  "MCUCXR_0041": {
+   "tb": 0
+  },
+  "MCUCXR_0046": {
+   "tb": 0
+  },
+  "MCUCXR_0047": {
+   "tb": 0
+  },
+  "MCUCXR_0048": {
+   "tb": 0
+  },
+  "MCUCXR_0051": {
+   "tb": 0
+  },
+  "MCUCXR_0053": {
+   "tb": 0
+  },
+  "MCUCXR_0060": {
+   "tb": 0
+  },
+  "MCUCXR_0064": {
+   "tb": 0
+  },
+  "MCUCXR_0069": {
+   "tb": 0
+  },
+  "MCUCXR_0071": {
+   "tb": 0
+  },
+  "MCUCXR_0077": {
+   "tb": 0
+  },
+  "MCUCXR_0079": {
+   "tb": 0
+  },
+  "MCUCXR_0082": {
+   "tb": 0
+  },
+  "MCUCXR_0083": {
+   "tb": 0
+  },
+  "MCUCXR_0085": {
+   "tb": 0
+  },
+  "MCUCXR_0086": {
+   "tb": 0
+  },
+  "MCUCXR_0089": {
+   "tb": 0
+  },
+  "MCUCXR_0092": {
+   "tb": 0
+  },
+  "MCUCXR_0095": {
+   "tb": 0
+  },
+  "MCUCXR_0096": {
+   "tb": 0
+  },
+  "MCUCXR_0113": {
+   "tb": 1
+  },
+  "MCUCXR_0140": {
+   "tb": 1
+  },
+  "MCUCXR_0166": {
+   "tb": 1
+  },
+  "MCUCXR_0170": {
+   "tb": 1
+  },
+  "MCUCXR_0188": {
+   "tb": 1
+  },
+  "MCUCXR_0196": {
+   "tb": 1
+  },
+  "MCUCXR_0213": {
+   "tb": 1
+  },
+  "MCUCXR_0243": {
+   "tb": 1
+  },
+  "MCUCXR_0255": {
+   "tb": 1
+  },
+  "MCUCXR_0294": {
+   "tb": 1
+  },
+  "MCUCXR_0301": {
+   "tb": 1
+  },
+  "MCUCXR_0309": {
+   "tb": 1
+  },
+  "MCUCXR_0311": {
+   "tb": 1
+  },
+  "MCUCXR_0313": {
+   "tb": 1
+  },
+  "MCUCXR_0348": {
+   "tb": 1
+  },
+  "MCUCXR_0372": {
+   "tb": 1
+  },
+  "MCUCXR_0383": {
+   "tb": 1
+  },
+  "MCUCXR_0393": {
+   "tb": 1
+  }
+ },
+ "ct": {
+  "KiTS-00002": {
+   "kidney_volume_ml": 541.4,
+   "tumor_volume_ml": 35.1
+  },
+  "KiTS-00003": {
+   "kidney_volume_ml": 393.8,
+   "tumor_volume_ml": 10.2
+  },
+  "KiTS-00005": {
+   "kidney_volume_ml": 430.8,
+   "tumor_volume_ml": 60.2
+  },
+  "KiTS-00013": {
+   "kidney_volume_ml": 276.0,
+   "tumor_volume_ml": 39.2
+  },
+  "KiTS-00015": {
+   "kidney_volume_ml": 929.2,
+   "tumor_volume_ml": 16.9
+  },
+  "KiTS-00021": {
+   "kidney_volume_ml": 350.5,
+   "tumor_volume_ml": 24.2
+  },
+  "KiTS-00030": {
+   "kidney_volume_ml": 207.6,
+   "tumor_volume_ml": 1465.7
+  },
+  "KiTS-00036": {
+   "kidney_volume_ml": 557.9,
+   "tumor_volume_ml": 76.7
+  },
+  "KiTS-00037": {
+   "kidney_volume_ml": 1021.8,
+   "tumor_volume_ml": 5.9
+  },
+  "KiTS-00042": {
+   "kidney_volume_ml": 363.6,
+   "tumor_volume_ml": 1420.3
+  },
+  "KiTS-00044": {
+   "kidney_volume_ml": 525.4,
+   "tumor_volume_ml": 129.2
+  },
+  "KiTS-00045": {
+   "kidney_volume_ml": 205.1,
+   "tumor_volume_ml": 66.8
+  },
+  "KiTS-00047": {
+   "kidney_volume_ml": 384.8,
+   "tumor_volume_ml": 155.6
+  },
+  "KiTS-00061": {
+   "kidney_volume_ml": 595.3,
+   "tumor_volume_ml": 109.9
+  },
+  "KiTS-00064": {
+   "kidney_volume_ml": 293.8,
+   "tumor_volume_ml": 9.9
+  },
+  "KiTS-00073": {
+   "kidney_volume_ml": 542.9,
+   "tumor_volume_ml": 448.3
+  },
+  "KiTS-00080": {
+   "kidney_volume_ml": 406.3,
+   "tumor_volume_ml": 40.5
+  },
+  "KiTS-00085": {
+   "kidney_volume_ml": 414.9,
+   "tumor_volume_ml": 8.0
+  },
+  "KiTS-00100": {
+   "kidney_volume_ml": 308.4,
+   "tumor_volume_ml": 2.7
+  },
+  "KiTS-00104": {
+   "kidney_volume_ml": 352.0,
+   "tumor_volume_ml": 66.3
+  },
+  "KiTS-00111": {
+   "kidney_volume_ml": 446.4,
+   "tumor_volume_ml": 27.6
+  },
+  "KiTS-00140": {
+   "kidney_volume_ml": 494.3,
+   "tumor_volume_ml": 5.1
+  },
+  "KiTS-00152": {
+   "kidney_volume_ml": 389.1,
+   "tumor_volume_ml": 9.8
+  },
+  "KiTS-00167": {
+   "kidney_volume_ml": 490.5,
+   "tumor_volume_ml": 7.6
+  },
+  "KiTS-00168": {
+   "kidney_volume_ml": 257.2,
+   "tumor_volume_ml": 33.7
+  },
+  "KiTS-00169": {
+   "kidney_volume_ml": 377.5,
+   "tumor_volume_ml": 42.0
+  },
+  "KiTS-00182": {
+   "kidney_volume_ml": 547.0,
+   "tumor_volume_ml": 6.5
+  },
+  "KiTS-00196": {
+   "kidney_volume_ml": 454.4,
+   "tumor_volume_ml": 44.1
+  },
+  "KiTS-00201": {
+   "kidney_volume_ml": 605.1,
+   "tumor_volume_ml": 2.6
+  },
+  "KiTS-00202": {
+   "kidney_volume_ml": 367.6,
+   "tumor_volume_ml": 117.1
+  },
+  "KiTS-00205": {
+   "kidney_volume_ml": 316.7,
+   "tumor_volume_ml": 12.9
+  },
+  "KiTS-00209": {
+   "kidney_volume_ml": 477.9,
+   "tumor_volume_ml": 2.4
+  }
+ },
+ "tool_seconds_median": {
+  "chest_xray_tb_classifier": 0.12842359999922337,
+  "chest_xray_lung_fields": 0.05164810000133002,
+  "chest_xray_patient_demographics": 0.0004709999993792735,
+  "ct_kidney_tumor_segmentation": 3.111324900000909,
+  "ct_study_info": 0.00034080000114045106
+ }
+}

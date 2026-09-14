@@ -1,0 +1,20 @@
+{
+  "tb_classifier": {
+    "cases": 42,
+    "accuracy": 0.8571,
+    "sensitivity": 0.7222,
+    "specificity": 0.9583
+  },
+  "kidney_segmentation": {
+    "cases": 32,
+    "tumor_found_when_present": 1.0,
+    "tumor_volume_abs_error_ml_median": 5.8,
+    "tumor_volume_rel_error_median": 0.179,
+    "kidney_volume_abs_error_ml_median": 8.3,
+    "worst_tumor_case": [
+      "KiTS-00037",
+      430.7,
+      5.9
+    ]
+  }
+}

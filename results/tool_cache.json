@@ -1,0 +1,1206 @@
+{
+ "chest_xray_tb_classifier": {
+  "{\"case_id\": \"MCUCXR_0006\"}": {
+   "case_id": "MCUCXR_0006",
+   "tb_probability": 0.024,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0015\"}": {
+   "case_id": "MCUCXR_0015",
+   "tb_probability": 0.27,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0019\"}": {
+   "case_id": "MCUCXR_0019",
+   "tb_probability": 0.7834,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0024\"}": {
+   "case_id": "MCUCXR_0024",
+   "tb_probability": 0.0359,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0041\"}": {
+   "case_id": "MCUCXR_0041",
+   "tb_probability": 0.0497,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0046\"}": {
+   "case_id": "MCUCXR_0046",
+   "tb_probability": 0.0017,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0047\"}": {
+   "case_id": "MCUCXR_0047",
+   "tb_probability": 0.2058,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0048\"}": {
+   "case_id": "MCUCXR_0048",
+   "tb_probability": 0.217,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0051\"}": {
+   "case_id": "MCUCXR_0051",
+   "tb_probability": 0.0983,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0053\"}": {
+   "case_id": "MCUCXR_0053",
+   "tb_probability": 0.0201,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0060\"}": {
+   "case_id": "MCUCXR_0060",
+   "tb_probability": 0.1036,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0064\"}": {
+   "case_id": "MCUCXR_0064",
+   "tb_probability": 0.0225,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0069\"}": {
+   "case_id": "MCUCXR_0069",
+   "tb_probability": 0.1314,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0071\"}": {
+   "case_id": "MCUCXR_0071",
+   "tb_probability": 0.0156,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0077\"}": {
+   "case_id": "MCUCXR_0077",
+   "tb_probability": 0.4921,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0079\"}": {
+   "case_id": "MCUCXR_0079",
+   "tb_probability": 0.0461,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0082\"}": {
+   "case_id": "MCUCXR_0082",
+   "tb_probability": 0.0303,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0083\"}": {
+   "case_id": "MCUCXR_0083",
+   "tb_probability": 0.2958,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0085\"}": {
+   "case_id": "MCUCXR_0085",
+   "tb_probability": 0.0012,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0086\"}": {
+   "case_id": "MCUCXR_0086",
+   "tb_probability": 0.0066,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0089\"}": {
+   "case_id": "MCUCXR_0089",
+   "tb_probability": 0.2668,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0092\"}": {
+   "case_id": "MCUCXR_0092",
+   "tb_probability": 0.0602,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0095\"}": {
+   "case_id": "MCUCXR_0095",
+   "tb_probability": 0.0159,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0096\"}": {
+   "case_id": "MCUCXR_0096",
+   "tb_probability": 0.0059,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0113\"}": {
+   "case_id": "MCUCXR_0113",
+   "tb_probability": 0.9197,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0140\"}": {
+   "case_id": "MCUCXR_0140",
+   "tb_probability": 0.0345,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0166\"}": {
+   "case_id": "MCUCXR_0166",
+   "tb_probability": 0.9042,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0170\"}": {
+   "case_id": "MCUCXR_0170",
+   "tb_probability": 0.9055,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0188\"}": {
+   "case_id": "MCUCXR_0188",
+   "tb_probability": 0.9394,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0196\"}": {
+   "case_id": "MCUCXR_0196",
+   "tb_probability": 0.8756,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0213\"}": {
+   "case_id": "MCUCXR_0213",
+   "tb_probability": 0.8804,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0243\"}": {
+   "case_id": "MCUCXR_0243",
+   "tb_probability": 0.961,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0255\"}": {
+   "case_id": "MCUCXR_0255",
+   "tb_probability": 0.6449,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0294\"}": {
+   "case_id": "MCUCXR_0294",
+   "tb_probability": 0.551,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0301\"}": {
+   "case_id": "MCUCXR_0301",
+   "tb_probability": 0.0883,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0309\"}": {
+   "case_id": "MCUCXR_0309",
+   "tb_probability": 0.928,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0311\"}": {
+   "case_id": "MCUCXR_0311",
+   "tb_probability": 0.8913,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0313\"}": {
+   "case_id": "MCUCXR_0313",
+   "tb_probability": 0.9295,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0348\"}": {
+   "case_id": "MCUCXR_0348",
+   "tb_probability": 0.2622,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0372\"}": {
+   "case_id": "MCUCXR_0372",
+   "tb_probability": 0.5745,
+   "predicted_label": "tuberculosis"
+  },
+  "{\"case_id\": \"MCUCXR_0383\"}": {
+   "case_id": "MCUCXR_0383",
+   "tb_probability": 0.0004,
+   "predicted_label": "normal"
+  },
+  "{\"case_id\": \"MCUCXR_0393\"}": {
+   "case_id": "MCUCXR_0393",
+   "tb_probability": 0.0373,
+   "predicted_label": "normal"
+  }
+ },
+ "chest_xray_lung_fields": {
+  "{\"case_id\": \"MCUCXR_0006\"}": {
+   "case_id": "MCUCXR_0006",
+   "left_lung_area_px": 2250833,
+   "right_lung_area_px": 1938554,
+   "left_to_right_ratio": 1.1611,
+   "lung_fraction_of_image": 0.213
+  },
+  "{\"case_id\": \"MCUCXR_0015\"}": {
+   "case_id": "MCUCXR_0015",
+   "left_lung_area_px": 3156264,
+   "right_lung_area_px": 2706129,
+   "left_to_right_ratio": 1.1663,
+   "lung_fraction_of_image": 0.2981
+  },
+  "{\"case_id\": \"MCUCXR_0019\"}": {
+   "case_id": "MCUCXR_0019",
+   "left_lung_area_px": 2990493,
+   "right_lung_area_px": 2673587,
+   "left_to_right_ratio": 1.1185,
+   "lung_fraction_of_image": 0.288
+  },
+  "{\"case_id\": \"MCUCXR_0024\"}": {
+   "case_id": "MCUCXR_0024",
+   "left_lung_area_px": 1881392,
+   "right_lung_area_px": 1653818,
+   "left_to_right_ratio": 1.1376,
+   "lung_fraction_of_image": 0.1798
+  },
+  "{\"case_id\": \"MCUCXR_0041\"}": {
+   "case_id": "MCUCXR_0041",
+   "left_lung_area_px": 1874945,
+   "right_lung_area_px": 1536384,
+   "left_to_right_ratio": 1.2204,
+   "lung_fraction_of_image": 0.1735
+  },
+  "{\"case_id\": \"MCUCXR_0046\"}": {
+   "case_id": "MCUCXR_0046",
+   "left_lung_area_px": 2926273,
+   "right_lung_area_px": 2524249,
+   "left_to_right_ratio": 1.1593,
+   "lung_fraction_of_image": 0.2772
+  },
+  "{\"case_id\": \"MCUCXR_0047\"}": {
+   "case_id": "MCUCXR_0047",
+   "left_lung_area_px": 2857346,
+   "right_lung_area_px": 2127408,
+   "left_to_right_ratio": 1.3431,
+   "lung_fraction_of_image": 0.2535
+  },
+  "{\"case_id\": \"MCUCXR_0048\"}": {
+   "case_id": "MCUCXR_0048",
+   "left_lung_area_px": 2115460,
+   "right_lung_area_px": 1721043,
+   "left_to_right_ratio": 1.2292,
+   "lung_fraction_of_image": 0.1951
+  },
+  "{\"case_id\": \"MCUCXR_0051\"}": {
+   "case_id": "MCUCXR_0051",
+   "left_lung_area_px": 3595336,
+   "right_lung_area_px": 3169392,
+   "left_to_right_ratio": 1.1344,
+   "lung_fraction_of_image": 0.344
+  },
+  "{\"case_id\": \"MCUCXR_0053\"}": {
+   "case_id": "MCUCXR_0053",
+   "left_lung_area_px": 1863404,
+   "right_lung_area_px": 1380272,
+   "left_to_right_ratio": 1.35,
+   "lung_fraction_of_image": 0.1649
+  },
+  "{\"case_id\": \"MCUCXR_0060\"}": {
+   "case_id": "MCUCXR_0060",
+   "left_lung_area_px": 1063431,
+   "right_lung_area_px": 879299,
+   "left_to_right_ratio": 1.2094,
+   "lung_fraction_of_image": 0.0988
+  },
+  "{\"case_id\": \"MCUCXR_0064\"}": {
+   "case_id": "MCUCXR_0064",
+   "left_lung_area_px": 2559222,
+   "right_lung_area_px": 1909114,
+   "left_to_right_ratio": 1.3405,
+   "lung_fraction_of_image": 0.2272
+  },
+  "{\"case_id\": \"MCUCXR_0069\"}": {
+   "case_id": "MCUCXR_0069",
+   "left_lung_area_px": 2942279,
+   "right_lung_area_px": 2749402,
+   "left_to_right_ratio": 1.0702,
+   "lung_fraction_of_image": 0.2894
+  },
+  "{\"case_id\": \"MCUCXR_0071\"}": {
+   "case_id": "MCUCXR_0071",
+   "left_lung_area_px": 2678073,
+   "right_lung_area_px": 2448416,
+   "left_to_right_ratio": 1.0938,
+   "lung_fraction_of_image": 0.2607
+  },
+  "{\"case_id\": \"MCUCXR_0077\"}": {
+   "case_id": "MCUCXR_0077",
+   "left_lung_area_px": 1417270,
+   "right_lung_area_px": 1228895,
+   "left_to_right_ratio": 1.1533,
+   "lung_fraction_of_image": 0.1346
+  },
+  "{\"case_id\": \"MCUCXR_0079\"}": {
+   "case_id": "MCUCXR_0079",
+   "left_lung_area_px": 3564046,
+   "right_lung_area_px": 3291977,
+   "left_to_right_ratio": 1.0826,
+   "lung_fraction_of_image": 0.3486
+  },
+  "{\"case_id\": \"MCUCXR_0082\"}": {
+   "case_id": "MCUCXR_0082",
+   "left_lung_area_px": 2587068,
+   "right_lung_area_px": 2386318,
+   "left_to_right_ratio": 1.0841,
+   "lung_fraction_of_image": 0.2529
+  },
+  "{\"case_id\": \"MCUCXR_0083\"}": {
+   "case_id": "MCUCXR_0083",
+   "left_lung_area_px": 3164712,
+   "right_lung_area_px": 3257687,
+   "left_to_right_ratio": 0.9715,
+   "lung_fraction_of_image": 0.3266
+  },
+  "{\"case_id\": \"MCUCXR_0085\"}": {
+   "case_id": "MCUCXR_0085",
+   "left_lung_area_px": 2518633,
+   "right_lung_area_px": 2167276,
+   "left_to_right_ratio": 1.1621,
+   "lung_fraction_of_image": 0.2383
+  },
+  "{\"case_id\": \"MCUCXR_0086\"}": {
+   "case_id": "MCUCXR_0086",
+   "left_lung_area_px": 1965048,
+   "right_lung_area_px": 1637805,
+   "left_to_right_ratio": 1.1998,
+   "lung_fraction_of_image": 0.1832
+  },
+  "{\"case_id\": \"MCUCXR_0089\"}": {
+   "case_id": "MCUCXR_0089",
+   "left_lung_area_px": 3932509,
+   "right_lung_area_px": 3369890,
+   "left_to_right_ratio": 1.167,
+   "lung_fraction_of_image": 0.3713
+  },
+  "{\"case_id\": \"MCUCXR_0092\"}": {
+   "case_id": "MCUCXR_0092",
+   "left_lung_area_px": 2559294,
+   "right_lung_area_px": 2247944,
+   "left_to_right_ratio": 1.1385,
+   "lung_fraction_of_image": 0.2444
+  },
+  "{\"case_id\": \"MCUCXR_0095\"}": {
+   "case_id": "MCUCXR_0095",
+   "left_lung_area_px": 3770539,
+   "right_lung_area_px": 2815995,
+   "left_to_right_ratio": 1.339,
+   "lung_fraction_of_image": 0.3349
+  },
+  "{\"case_id\": \"MCUCXR_0096\"}": {
+   "case_id": "MCUCXR_0096",
+   "left_lung_area_px": 2976988,
+   "right_lung_area_px": 2367819,
+   "left_to_right_ratio": 1.2573,
+   "lung_fraction_of_image": 0.2718
+  },
+  "{\"case_id\": \"MCUCXR_0113\"}": {
+   "case_id": "MCUCXR_0113",
+   "left_lung_area_px": 1724903,
+   "right_lung_area_px": 1837980,
+   "left_to_right_ratio": 0.9385,
+   "lung_fraction_of_image": 0.1812
+  },
+  "{\"case_id\": \"MCUCXR_0140\"}": {
+   "case_id": "MCUCXR_0140",
+   "left_lung_area_px": 2660941,
+   "right_lung_area_px": 2478064,
+   "left_to_right_ratio": 1.0738,
+   "lung_fraction_of_image": 0.2613
+  },
+  "{\"case_id\": \"MCUCXR_0166\"}": {
+   "case_id": "MCUCXR_0166",
+   "left_lung_area_px": 3278665,
+   "right_lung_area_px": 3563641,
+   "left_to_right_ratio": 0.92,
+   "lung_fraction_of_image": 0.3479
+  },
+  "{\"case_id\": \"MCUCXR_0170\"}": {
+   "case_id": "MCUCXR_0170",
+   "left_lung_area_px": 3378307,
+   "right_lung_area_px": 3725337,
+   "left_to_right_ratio": 0.9068,
+   "lung_fraction_of_image": 0.3612
+  },
+  "{\"case_id\": \"MCUCXR_0188\"}": {
+   "case_id": "MCUCXR_0188",
+   "left_lung_area_px": 3372423,
+   "right_lung_area_px": 3357215,
+   "left_to_right_ratio": 1.0045,
+   "lung_fraction_of_image": 0.3422
+  },
+  "{\"case_id\": \"MCUCXR_0196\"}": {
+   "case_id": "MCUCXR_0196",
+   "left_lung_area_px": 2898671,
+   "right_lung_area_px": 1863711,
+   "left_to_right_ratio": 1.5553,
+   "lung_fraction_of_image": 0.2422
+  },
+  "{\"case_id\": \"MCUCXR_0213\"}": {
+   "case_id": "MCUCXR_0213",
+   "left_lung_area_px": 2715261,
+   "right_lung_area_px": 2280671,
+   "left_to_right_ratio": 1.1906,
+   "lung_fraction_of_image": 0.254
+  },
+  "{\"case_id\": \"MCUCXR_0243\"}": {
+   "case_id": "MCUCXR_0243",
+   "left_lung_area_px": 3585093,
+   "right_lung_area_px": 2797592,
+   "left_to_right_ratio": 1.2815,
+   "lung_fraction_of_image": 0.3246
+  },
+  "{\"case_id\": \"MCUCXR_0255\"}": {
+   "case_id": "MCUCXR_0255",
+   "left_lung_area_px": 3505067,
+   "right_lung_area_px": 3082465,
+   "left_to_right_ratio": 1.1371,
+   "lung_fraction_of_image": 0.335
+  },
+  "{\"case_id\": \"MCUCXR_0294\"}": {
+   "case_id": "MCUCXR_0294",
+   "left_lung_area_px": 2408098,
+   "right_lung_area_px": 1957524,
+   "left_to_right_ratio": 1.2302,
+   "lung_fraction_of_image": 0.222
+  },
+  "{\"case_id\": \"MCUCXR_0301\"}": {
+   "case_id": "MCUCXR_0301",
+   "left_lung_area_px": 2944755,
+   "right_lung_area_px": 2957049,
+   "left_to_right_ratio": 0.9958,
+   "lung_fraction_of_image": 0.3001
+  },
+  "{\"case_id\": \"MCUCXR_0309\"}": {
+   "case_id": "MCUCXR_0309",
+   "left_lung_area_px": 1749957,
+   "right_lung_area_px": 1503759,
+   "left_to_right_ratio": 1.1637,
+   "lung_fraction_of_image": 0.1655
+  },
+  "{\"case_id\": \"MCUCXR_0311\"}": {
+   "case_id": "MCUCXR_0311",
+   "left_lung_area_px": 1680806,
+   "right_lung_area_px": 1383276,
+   "left_to_right_ratio": 1.2151,
+   "lung_fraction_of_image": 0.1558
+  },
+  "{\"case_id\": \"MCUCXR_0313\"}": {
+   "case_id": "MCUCXR_0313",
+   "left_lung_area_px": 2819101,
+   "right_lung_area_px": 2317067,
+   "left_to_right_ratio": 1.2167,
+   "lung_fraction_of_image": 0.2612
+  },
+  "{\"case_id\": \"MCUCXR_0348\"}": {
+   "case_id": "MCUCXR_0348",
+   "left_lung_area_px": 2065894,
+   "right_lung_area_px": 1211291,
+   "left_to_right_ratio": 1.7055,
+   "lung_fraction_of_image": 0.1666
+  },
+  "{\"case_id\": \"MCUCXR_0372\"}": {
+   "case_id": "MCUCXR_0372",
+   "left_lung_area_px": 2113838,
+   "right_lung_area_px": 2186636,
+   "left_to_right_ratio": 0.9667,
+   "lung_fraction_of_image": 0.2187
+  },
+  "{\"case_id\": \"MCUCXR_0383\"}": {
+   "case_id": "MCUCXR_0383",
+   "left_lung_area_px": 2391948,
+   "right_lung_area_px": 2142163,
+   "left_to_right_ratio": 1.1166,
+   "lung_fraction_of_image": 0.2306
+  },
+  "{\"case_id\": \"MCUCXR_0393\"}": {
+   "case_id": "MCUCXR_0393",
+   "left_lung_area_px": 2891962,
+   "right_lung_area_px": 2161535,
+   "left_to_right_ratio": 1.3379,
+   "lung_fraction_of_image": 0.257
+  }
+ },
+ "chest_xray_patient_demographics": {
+  "{\"case_id\": \"MCUCXR_0006\"}": {
+   "case_id": "MCUCXR_0006",
+   "sex": "female",
+   "age_years": 70
+  },
+  "{\"case_id\": \"MCUCXR_0015\"}": {
+   "case_id": "MCUCXR_0015",
+   "sex": "male",
+   "age_years": 48
+  },
+  "{\"case_id\": \"MCUCXR_0019\"}": {
+   "case_id": "MCUCXR_0019",
+   "sex": "male",
+   "age_years": 33
+  },
+  "{\"case_id\": \"MCUCXR_0024\"}": {
+   "case_id": "MCUCXR_0024",
+   "sex": "female",
+   "age_years": 37
+  },
+  "{\"case_id\": \"MCUCXR_0041\"}": {
+   "case_id": "MCUCXR_0041",
+   "sex": "female",
+   "age_years": 11
+  },
+  "{\"case_id\": \"MCUCXR_0046\"}": {
+   "case_id": "MCUCXR_0046",
+   "sex": "female",
+   "age_years": 16
+  },
+  "{\"case_id\": \"MCUCXR_0047\"}": {
+   "case_id": "MCUCXR_0047",
+   "sex": "female",
+   "age_years": 35
+  },
+  "{\"case_id\": \"MCUCXR_0048\"}": {
+   "case_id": "MCUCXR_0048",
+   "sex": "female",
+   "age_years": 26
+  },
+  "{\"case_id\": \"MCUCXR_0051\"}": {
+   "case_id": "MCUCXR_0051",
+   "sex": "male",
+   "age_years": 21
+  },
+  "{\"case_id\": \"MCUCXR_0053\"}": {
+   "case_id": "MCUCXR_0053",
+   "sex": "female",
+   "age_years": 30
+  },
+  "{\"case_id\": \"MCUCXR_0060\"}": {
+   "case_id": "MCUCXR_0060",
+   "sex": "male",
+   "age_years": 4
+  },
+  "{\"case_id\": \"MCUCXR_0064\"}": {
+   "case_id": "MCUCXR_0064",
+   "sex": "female",
+   "age_years": 47
+  },
+  "{\"case_id\": \"MCUCXR_0069\"}": {
+   "case_id": "MCUCXR_0069",
+   "sex": "male",
+   "age_years": 50
+  },
+  "{\"case_id\": \"MCUCXR_0071\"}": {
+   "case_id": "MCUCXR_0071",
+   "sex": "female",
+   "age_years": 33
+  },
+  "{\"case_id\": \"MCUCXR_0077\"}": {
+   "case_id": "MCUCXR_0077",
+   "sex": "female",
+   "age_years": 8
+  },
+  "{\"case_id\": \"MCUCXR_0079\"}": {
+   "case_id": "MCUCXR_0079",
+   "sex": "male",
+   "age_years": 44
+  },
+  "{\"case_id\": \"MCUCXR_0082\"}": {
+   "case_id": "MCUCXR_0082",
+   "sex": "female",
+   "age_years": 20
+  },
+  "{\"case_id\": \"MCUCXR_0083\"}": {
+   "case_id": "MCUCXR_0083",
+   "sex": "male",
+   "age_years": 52
+  },
+  "{\"case_id\": \"MCUCXR_0085\"}": {
+   "case_id": "MCUCXR_0085",
+   "sex": "female",
+   "age_years": 56
+  },
+  "{\"case_id\": \"MCUCXR_0086\"}": {
+   "case_id": "MCUCXR_0086",
+   "sex": "female",
+   "age_years": 28
+  },
+  "{\"case_id\": \"MCUCXR_0089\"}": {
+   "case_id": "MCUCXR_0089",
+   "sex": "male",
+   "age_years": 44
+  },
+  "{\"case_id\": \"MCUCXR_0092\"}": {
+   "case_id": "MCUCXR_0092",
+   "sex": "male",
+   "age_years": 44
+  },
+  "{\"case_id\": \"MCUCXR_0095\"}": {
+   "case_id": "MCUCXR_0095",
+   "sex": "male",
+   "age_years": 53
+  },
+  "{\"case_id\": \"MCUCXR_0096\"}": {
+   "case_id": "MCUCXR_0096",
+   "sex": "female",
+   "age_years": 43
+  },
+  "{\"case_id\": \"MCUCXR_0113\"}": {
+   "case_id": "MCUCXR_0113",
+   "sex": "female",
+   "age_years": 84
+  },
+  "{\"case_id\": \"MCUCXR_0140\"}": {
+   "case_id": "MCUCXR_0140",
+   "sex": "male",
+   "age_years": 34
+  },
+  "{\"case_id\": \"MCUCXR_0166\"}": {
+   "case_id": "MCUCXR_0166",
+   "sex": "male",
+   "age_years": 49
+  },
+  "{\"case_id\": \"MCUCXR_0170\"}": {
+   "case_id": "MCUCXR_0170",
+   "sex": "male",
+   "age_years": 49
+  },
+  "{\"case_id\": \"MCUCXR_0188\"}": {
+   "case_id": "MCUCXR_0188",
+   "sex": "male",
+   "age_years": 61
+  },
+  "{\"case_id\": \"MCUCXR_0196\"}": {
+   "case_id": "MCUCXR_0196",
+   "sex": "female",
+   "age_years": 26
+  },
+  "{\"case_id\": \"MCUCXR_0213\"}": {
+   "case_id": "MCUCXR_0213",
+   "sex": "female",
+   "age_years": 89
+  },
+  "{\"case_id\": \"MCUCXR_0243\"}": {
+   "case_id": "MCUCXR_0243",
+   "sex": "male",
+   "age_years": 54
+  },
+  "{\"case_id\": \"MCUCXR_0255\"}": {
+   "case_id": "MCUCXR_0255",
+   "sex": "male",
+   "age_years": 33
+  },
+  "{\"case_id\": \"MCUCXR_0294\"}": {
+   "case_id": "MCUCXR_0294",
+   "sex": "female",
+   "age_years": 63
+  },
+  "{\"case_id\": \"MCUCXR_0301\"}": {
+   "case_id": "MCUCXR_0301",
+   "sex": "male",
+   "age_years": 47
+  },
+  "{\"case_id\": \"MCUCXR_0309\"}": {
+   "case_id": "MCUCXR_0309",
+   "sex": "female",
+   "age_years": 89
+  },
+  "{\"case_id\": \"MCUCXR_0311\"}": {
+   "case_id": "MCUCXR_0311",
+   "sex": "female",
+   "age_years": 89
+  },
+  "{\"case_id\": \"MCUCXR_0313\"}": {
+   "case_id": "MCUCXR_0313",
+   "sex": "male",
+   "age_years": 15
+  },
+  "{\"case_id\": \"MCUCXR_0348\"}": {
+   "case_id": "MCUCXR_0348",
+   "sex": "female",
+   "age_years": 69
+  },
+  "{\"case_id\": \"MCUCXR_0372\"}": {
+   "case_id": "MCUCXR_0372",
+   "sex": "female",
+   "age_years": 49
+  },
+  "{\"case_id\": \"MCUCXR_0383\"}": {
+   "case_id": "MCUCXR_0383",
+   "sex": "female",
+   "age_years": 14
+  },
+  "{\"case_id\": \"MCUCXR_0393\"}": {
+   "case_id": "MCUCXR_0393",
+   "sex": "female",
+   "age_years": 30
+  }
+ },
+ "ct_kidney_tumor_segmentation": {
+  "{\"case_id\": \"KiTS-00002\"}": {
+   "case_id": "KiTS-00002",
+   "kidney_volume_ml": 533.1,
+   "tumor_volume_ml": 43.4,
+   "tumor_found": true,
+   "tumor_regions": 7,
+   "largest_tumor_extent_mm": 49.5
+  },
+  "{\"case_id\": \"KiTS-00003\"}": {
+   "case_id": "KiTS-00003",
+   "kidney_volume_ml": 396.5,
+   "tumor_volume_ml": 9.8,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 28.5
+  },
+  "{\"case_id\": \"KiTS-00005\"}": {
+   "case_id": "KiTS-00005",
+   "kidney_volume_ml": 377.4,
+   "tumor_volume_ml": 60.8,
+   "tumor_found": true,
+   "tumor_regions": 4,
+   "largest_tumor_extent_mm": 52.5
+  },
+  "{\"case_id\": \"KiTS-00013\"}": {
+   "case_id": "KiTS-00013",
+   "kidney_volume_ml": 273.9,
+   "tumor_volume_ml": 36.0,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 43.5
+  },
+  "{\"case_id\": \"KiTS-00015\"}": {
+   "case_id": "KiTS-00015",
+   "kidney_volume_ml": 402.9,
+   "tumor_volume_ml": 18.4,
+   "tumor_found": true,
+   "tumor_regions": 2,
+   "largest_tumor_extent_mm": 37.5
+  },
+  "{\"case_id\": \"KiTS-00021\"}": {
+   "case_id": "KiTS-00021",
+   "kidney_volume_ml": 371.2,
+   "tumor_volume_ml": 5.5,
+   "tumor_found": true,
+   "tumor_regions": 4,
+   "largest_tumor_extent_mm": 24.0
+  },
+  "{\"case_id\": \"KiTS-00030\"}": {
+   "case_id": "KiTS-00030",
+   "kidney_volume_ml": 284.8,
+   "tumor_volume_ml": 1353.7,
+   "tumor_found": true,
+   "tumor_regions": 19,
+   "largest_tumor_extent_mm": 148.5
+  },
+  "{\"case_id\": \"KiTS-00036\"}": {
+   "case_id": "KiTS-00036",
+   "kidney_volume_ml": 553.2,
+   "tumor_volume_ml": 84.7,
+   "tumor_found": true,
+   "tumor_regions": 2,
+   "largest_tumor_extent_mm": 67.5
+  },
+  "{\"case_id\": \"KiTS-00037\"}": {
+   "case_id": "KiTS-00037",
+   "kidney_volume_ml": 585.4,
+   "tumor_volume_ml": 430.7,
+   "tumor_found": true,
+   "tumor_regions": 5,
+   "largest_tumor_extent_mm": 103.5
+  },
+  "{\"case_id\": \"KiTS-00042\"}": {
+   "case_id": "KiTS-00042",
+   "kidney_volume_ml": 413.6,
+   "tumor_volume_ml": 1132.7,
+   "tumor_found": true,
+   "tumor_regions": 9,
+   "largest_tumor_extent_mm": 142.5
+  },
+  "{\"case_id\": \"KiTS-00044\"}": {
+   "case_id": "KiTS-00044",
+   "kidney_volume_ml": 620.7,
+   "tumor_volume_ml": 41.8,
+   "tumor_found": true,
+   "tumor_regions": 5,
+   "largest_tumor_extent_mm": 69.0
+  },
+  "{\"case_id\": \"KiTS-00045\"}": {
+   "case_id": "KiTS-00045",
+   "kidney_volume_ml": 193.5,
+   "tumor_volume_ml": 67.8,
+   "tumor_found": true,
+   "tumor_regions": 4,
+   "largest_tumor_extent_mm": 52.5
+  },
+  "{\"case_id\": \"KiTS-00047\"}": {
+   "case_id": "KiTS-00047",
+   "kidney_volume_ml": 411.0,
+   "tumor_volume_ml": 155.7,
+   "tumor_found": true,
+   "tumor_regions": 8,
+   "largest_tumor_extent_mm": 73.5
+  },
+  "{\"case_id\": \"KiTS-00061\"}": {
+   "case_id": "KiTS-00061",
+   "kidney_volume_ml": 583.7,
+   "tumor_volume_ml": 122.6,
+   "tumor_found": true,
+   "tumor_regions": 5,
+   "largest_tumor_extent_mm": 73.5
+  },
+  "{\"case_id\": \"KiTS-00064\"}": {
+   "case_id": "KiTS-00064",
+   "kidney_volume_ml": 293.3,
+   "tumor_volume_ml": 1.2,
+   "tumor_found": true,
+   "tumor_regions": 4,
+   "largest_tumor_extent_mm": 13.5
+  },
+  "{\"case_id\": \"KiTS-00073\"}": {
+   "case_id": "KiTS-00073",
+   "kidney_volume_ml": 565.8,
+   "tumor_volume_ml": 396.8,
+   "tumor_found": true,
+   "tumor_regions": 8,
+   "largest_tumor_extent_mm": 115.5
+  },
+  "{\"case_id\": \"KiTS-00080\"}": {
+   "case_id": "KiTS-00080",
+   "kidney_volume_ml": 411.2,
+   "tumor_volume_ml": 34.7,
+   "tumor_found": true,
+   "tumor_regions": 2,
+   "largest_tumor_extent_mm": 45.0
+  },
+  "{\"case_id\": \"KiTS-00085\"}": {
+   "case_id": "KiTS-00085",
+   "kidney_volume_ml": 416.6,
+   "tumor_volume_ml": 2.2,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 21.0
+  },
+  "{\"case_id\": \"KiTS-00100\"}": {
+   "case_id": "KiTS-00100",
+   "kidney_volume_ml": 301.8,
+   "tumor_volume_ml": 2.9,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 27.0
+  },
+  "{\"case_id\": \"KiTS-00104\"}": {
+   "case_id": "KiTS-00104",
+   "kidney_volume_ml": 370.2,
+   "tumor_volume_ml": 45.6,
+   "tumor_found": true,
+   "tumor_regions": 2,
+   "largest_tumor_extent_mm": 46.5
+  },
+  "{\"case_id\": \"KiTS-00111\"}": {
+   "case_id": "KiTS-00111",
+   "kidney_volume_ml": 433.8,
+   "tumor_volume_ml": 29.0,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 42.0
+  },
+  "{\"case_id\": \"KiTS-00140\"}": {
+   "case_id": "KiTS-00140",
+   "kidney_volume_ml": 478.4,
+   "tumor_volume_ml": 13.0,
+   "tumor_found": true,
+   "tumor_regions": 2,
+   "largest_tumor_extent_mm": 40.5
+  },
+  "{\"case_id\": \"KiTS-00152\"}": {
+   "case_id": "KiTS-00152",
+   "kidney_volume_ml": 389.5,
+   "tumor_volume_ml": 10.0,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 28.5
+  },
+  "{\"case_id\": \"KiTS-00167\"}": {
+   "case_id": "KiTS-00167",
+   "kidney_volume_ml": 482.2,
+   "tumor_volume_ml": 4.4,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 24.0
+  },
+  "{\"case_id\": \"KiTS-00168\"}": {
+   "case_id": "KiTS-00168",
+   "kidney_volume_ml": 253.2,
+   "tumor_volume_ml": 28.1,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 43.5
+  },
+  "{\"case_id\": \"KiTS-00169\"}": {
+   "case_id": "KiTS-00169",
+   "kidney_volume_ml": 378.9,
+   "tumor_volume_ml": 24.0,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 37.5
+  },
+  "{\"case_id\": \"KiTS-00182\"}": {
+   "case_id": "KiTS-00182",
+   "kidney_volume_ml": 508.4,
+   "tumor_volume_ml": 7.9,
+   "tumor_found": true,
+   "tumor_regions": 2,
+   "largest_tumor_extent_mm": 27.0
+  },
+  "{\"case_id\": \"KiTS-00196\"}": {
+   "case_id": "KiTS-00196",
+   "kidney_volume_ml": 456.1,
+   "tumor_volume_ml": 39.2,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 55.5
+  },
+  "{\"case_id\": \"KiTS-00201\"}": {
+   "case_id": "KiTS-00201",
+   "kidney_volume_ml": 607.0,
+   "tumor_volume_ml": 3.1,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 22.5
+  },
+  "{\"case_id\": \"KiTS-00202\"}": {
+   "case_id": "KiTS-00202",
+   "kidney_volume_ml": 362.2,
+   "tumor_volume_ml": 85.5,
+   "tumor_found": true,
+   "tumor_regions": 3,
+   "largest_tumor_extent_mm": 66.0
+  },
+  "{\"case_id\": \"KiTS-00205\"}": {
+   "case_id": "KiTS-00205",
+   "kidney_volume_ml": 314.4,
+   "tumor_volume_ml": 5.6,
+   "tumor_found": true,
+   "tumor_regions": 3,
+   "largest_tumor_extent_mm": 28.5
+  },
+  "{\"case_id\": \"KiTS-00209\"}": {
+   "case_id": "KiTS-00209",
+   "kidney_volume_ml": 479.7,
+   "tumor_volume_ml": 0.7,
+   "tumor_found": true,
+   "tumor_regions": 1,
+   "largest_tumor_extent_mm": 12.0
+  }
+ },
+ "ct_study_info": {
+  "{\"case_id\": \"KiTS-00002\"}": {
+   "case_id": "KiTS-00002",
+   "sex": "male",
+   "age_years": 73,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Flash"
+  },
+  "{\"case_id\": \"KiTS-00003\"}": {
+   "case_id": "KiTS-00003",
+   "sex": "female",
+   "age_years": 43,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Edge"
+  },
+  "{\"case_id\": \"KiTS-00005\"}": {
+   "case_id": "KiTS-00005",
+   "sex": "male",
+   "age_years": 35,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Flash"
+  },
+  "{\"case_id\": \"KiTS-00013\"}": {
+   "case_id": "KiTS-00013",
+   "sex": "female",
+   "age_years": 82,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition AS+"
+  },
+  "{\"case_id\": \"KiTS-00015\"}": {
+   "case_id": "KiTS-00015",
+   "sex": "male",
+   "age_years": 58,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Emotion 16"
+  },
+  "{\"case_id\": \"KiTS-00021\"}": {
+   "case_id": "KiTS-00021",
+   "sex": "female",
+   "age_years": 72,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Edge"
+  },
+  "{\"case_id\": \"KiTS-00030\"}": {
+   "case_id": "KiTS-00030",
+   "sex": "female",
+   "age_years": 64,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Flash"
+  },
+  "{\"case_id\": \"KiTS-00036\"}": {
+   "case_id": "KiTS-00036",
+   "sex": "male",
+   "age_years": 50,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition AS"
+  },
+  "{\"case_id\": \"KiTS-00037\"}": {
+   "case_id": "KiTS-00037",
+   "sex": "male",
+   "age_years": 68,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation 64"
+  },
+  "{\"case_id\": \"KiTS-00042\"}": {
+   "case_id": "KiTS-00042",
+   "sex": "female",
+   "age_years": 38,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Edge"
+  },
+  "{\"case_id\": \"KiTS-00044\"}": {
+   "case_id": "KiTS-00044",
+   "sex": "male",
+   "age_years": 65,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Flash"
+  },
+  "{\"case_id\": \"KiTS-00045\"}": {
+   "case_id": "KiTS-00045",
+   "sex": "female",
+   "age_years": 60,
+   "scanner_manufacturer": "TOSHIBA",
+   "scanner_model": "Aquilion"
+  },
+  "{\"case_id\": \"KiTS-00047\"}": {
+   "case_id": "KiTS-00047",
+   "sex": "male",
+   "age_years": 73,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Flash"
+  },
+  "{\"case_id\": \"KiTS-00061\"}": {
+   "case_id": "KiTS-00061",
+   "sex": "male",
+   "age_years": 45,
+   "scanner_manufacturer": "GE MEDICAL SYSTEMS",
+   "scanner_model": "LightSpeed VCT"
+  },
+  "{\"case_id\": \"KiTS-00064\"}": {
+   "case_id": "KiTS-00064",
+   "sex": "female",
+   "age_years": 61,
+   "scanner_manufacturer": "GE MEDICAL SYSTEMS",
+   "scanner_model": "LightSpeed16"
+  },
+  "{\"case_id\": \"KiTS-00073\"}": {
+   "case_id": "KiTS-00073",
+   "sex": "male",
+   "age_years": 55,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation 64"
+  },
+  "{\"case_id\": \"KiTS-00080\"}": {
+   "case_id": "KiTS-00080",
+   "sex": "male",
+   "age_years": 36,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation 64"
+  },
+  "{\"case_id\": \"KiTS-00085\"}": {
+   "case_id": "KiTS-00085",
+   "sex": "male",
+   "age_years": 55,
+   "scanner_manufacturer": "TOSHIBA",
+   "scanner_model": "Aquilion"
+  },
+  "{\"case_id\": \"KiTS-00100\"}": {
+   "case_id": "KiTS-00100",
+   "sex": "female",
+   "age_years": 60,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Edge"
+  },
+  "{\"case_id\": \"KiTS-00104\"}": {
+   "case_id": "KiTS-00104",
+   "sex": "male",
+   "age_years": 72,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation 64"
+  },
+  "{\"case_id\": \"KiTS-00111\"}": {
+   "case_id": "KiTS-00111",
+   "sex": "female",
+   "age_years": 61,
+   "scanner_manufacturer": "GE MEDICAL SYSTEMS",
+   "scanner_model": "Optima CT660"
+  },
+  "{\"case_id\": \"KiTS-00140\"}": {
+   "case_id": "KiTS-00140",
+   "sex": "male",
+   "age_years": 58,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation 64"
+  },
+  "{\"case_id\": \"KiTS-00152\"}": {
+   "case_id": "KiTS-00152",
+   "sex": "male",
+   "age_years": 52,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Edge"
+  },
+  "{\"case_id\": \"KiTS-00167\"}": {
+   "case_id": "KiTS-00167",
+   "sex": "female",
+   "age_years": 26,
+   "scanner_manufacturer": "TOSHIBA",
+   "scanner_model": "Aquilion ONE"
+  },
+  "{\"case_id\": \"KiTS-00168\"}": {
+   "case_id": "KiTS-00168",
+   "sex": "female",
+   "age_years": 60,
+   "scanner_manufacturer": "GE MEDICAL SYSTEMS",
+   "scanner_model": "LightSpeed16"
+  },
+  "{\"case_id\": \"KiTS-00169\"}": {
+   "case_id": "KiTS-00169",
+   "sex": "male",
+   "age_years": 62,
+   "scanner_manufacturer": "TOSHIBA",
+   "scanner_model": "Aquilion PRIME"
+  },
+  "{\"case_id\": \"KiTS-00182\"}": {
+   "case_id": "KiTS-00182",
+   "sex": "female",
+   "age_years": 62,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation Cardiac"
+  },
+  "{\"case_id\": \"KiTS-00196\"}": {
+   "case_id": "KiTS-00196",
+   "sex": "male",
+   "age_years": 57,
+   "scanner_manufacturer": "Philips",
+   "scanner_model": "iCT 256"
+  },
+  "{\"case_id\": \"KiTS-00201\"}": {
+   "case_id": "KiTS-00201",
+   "sex": "male",
+   "age_years": 53,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Emotion 16 (2007)"
+  },
+  "{\"case_id\": \"KiTS-00202\"}": {
+   "case_id": "KiTS-00202",
+   "sex": "female",
+   "age_years": 55,
+   "scanner_manufacturer": "GE MEDICAL SYSTEMS",
+   "scanner_model": "Discovery CT750 HD"
+  },
+  "{\"case_id\": \"KiTS-00205\"}": {
+   "case_id": "KiTS-00205",
+   "sex": "female",
+   "age_years": 66,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "Sensation 16 with Akron Q tube"
+  },
+  "{\"case_id\": \"KiTS-00209\"}": {
+   "case_id": "KiTS-00209",
+   "sex": "male",
+   "age_years": 42,
+   "scanner_manufacturer": "SIEMENS",
+   "scanner_model": "SOMATOM Definition Edge"
+  }
+ }
+}
